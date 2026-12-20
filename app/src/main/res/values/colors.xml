@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_accent">#8AB4F8</color>
+    <color name="widget_text_primary">#FFFFFF</color>
+    <color name="widget_text_secondary">#BDC1C6</color>
+    <color name="widget_light_accent">#5B55B7</color>
+    <color name="widget_light_text_primary">#202124</color>
+    <color name="widget_light_text_secondary">#60646C</color>
+    <color name="widget_glass_accent">#4667A9</color>
+    <color name="widget_glass_text_primary">#17243A</color>
+    <color name="widget_glass_text_secondary">#52647A</color>
+</resources>

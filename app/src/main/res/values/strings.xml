@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalendář widget Glass</string>
+    <string name="widget_label">Nejbližší události Glass</string>
+    <string name="widget_title">NEJBLIŽŠÍ UDÁLOSTI</string>
+    <string name="widget_description">Zobrazí dvě nejbližší události z Kalendáře.</string>
+    <string name="widget_need_permission">Klepnutím povolíte přístup ke kalendáři</string>
+    <string name="widget_no_events">Žádné nadcházející události</string>
+    <string name="event_no_title">(bez názvu)</string>
+    <string name="main_grant_button">Povolit přístup ke kalendáři</string>
+    <string name="main_status_ok">Přístup ke kalendáři je povolený. Widget přidáte dlouhým podržením plochy → Widgety → „Kalendář widget“.</string>
+    <string name="main_status_missing">Widget potřebuje oprávnění ke čtení kalendáře. Pokud se dialog nezobrazí, povolte Kalendář v Nastavení → Aplikace → Kalendář widget → Oprávnění.</string>
+    <string name="appearance_title">Vzhled widgetu</string>
+    <string name="appearance_light">Světlý režim</string>
+    <string name="appearance_dark">Tmavý režim</string>
+    <string name="appearance_glass">iOS glass</string>
+    <string name="appearance_note">Změna se ihned projeví ve všech widgetech na ploše. Skleněný styl používá průsvitné pozadí; systémový widget nepodporuje rozmazání pozadí.</string>
+</resources>
