@@ -63,14 +63,24 @@ class ChecklistWidgetProvider : AppWidgetProvider() {
 
             tasks.forEach { task ->
                 val row = RemoteViews(context.packageName, R.layout.widget_checklist_task)
-                row.setTextViewText(R.id.checklist_task_checkbox, task.title)
-                row.setBoolean(R.id.checklist_task_checkbox, "setChecked", task.completed)
+                row.setTextViewText(
+                    R.id.checklist_task_mark,
+                    context.getString(
+                        if (task.completed) R.string.checklist_task_mark_done
+                        else R.string.checklist_task_mark_open,
+                    ),
+                )
+                row.setTextViewText(R.id.checklist_task_title, task.title)
                 row.setTextColor(
-                    R.id.checklist_task_checkbox,
+                    R.id.checklist_task_mark,
+                    context.getColor(style.accent),
+                )
+                row.setTextColor(
+                    R.id.checklist_task_title,
                     context.getColor(style.primaryText),
                 )
                 row.setOnClickPendingIntent(
-                    R.id.checklist_task_checkbox,
+                    R.id.checklist_task_row,
                     toggleIntent(context, task.id),
                 )
                 views.addView(R.id.checklist_tasks, row)

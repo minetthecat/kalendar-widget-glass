@@ -25,4 +25,6 @@
     <string name="task_add_button">Přidat</string>
     <string name="task_delete">Smazat</string>
     <string name="task_empty_error">Zadejte text úkolu.</string>
+    <string name="checklist_task_mark_open">☐</string>
+    <string name="checklist_task_mark_done">☑</string>
 </resources>
