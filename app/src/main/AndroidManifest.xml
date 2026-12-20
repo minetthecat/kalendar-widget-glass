@@ -44,5 +44,18 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/calendar_widget_info" />
         </receiver>
+
+        <receiver
+            android:name=".ChecklistWidgetProvider"
+            android:exported="false"
+            android:label="@string/checklist_widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="cz.minetthecat.kalendarwidgetglass.ACTION_TOGGLE_TASK" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/checklist_widget_info" />
+        </receiver>
     </application>
 </manifest>
