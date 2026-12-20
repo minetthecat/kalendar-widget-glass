@@ -20,7 +20,8 @@ poloprůhledný podklad a světlý okraj.
 4. Přidejte widget přes dlouhé podržení plochy → Widgety → „Nejbližší události Glass“.
 
 Tato aplikace má vlastní identifikátor balíčku, takže ji lze nainstalovat vedle
-aplikace `Kalendář widget`.
+aplikace `Kalendář widget`. APK z Actions je podepsané dočasným ladicím klíčem;
+kvůli tomu je při instalaci nového sestavení potřeba předchozí verzi nejdřív odinstalovat.
 
 ## Sestavení
 
